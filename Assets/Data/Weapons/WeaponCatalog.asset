@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdc851f06fa07ea4f90b58a8449e9ca5, type: 3}
+  m_Name: WeaponCatalog
+  m_EditorClassIdentifier: 
+  weapons:
+  - {fileID: 11400000, guid: b602e6069229bed48b4a9f3a3d9c50e3, type: 2}
+  - {fileID: 11400000, guid: a887913bc24cb4b4c9f0ed55bd835721, type: 2}
+  - {fileID: 11400000, guid: 311c49fbb1509a14fbc806d4f1626e7b, type: 2}
+  - {fileID: 11400000, guid: dd131c8c4eb8ec644976c485c46275e8, type: 2}
+  - {fileID: 11400000, guid: 23d7f9dd2dd237142a622a88c330faad, type: 2}
+  - {fileID: 11400000, guid: afc1c56b0ab999a45801450eed06aacf, type: 2}
+  - {fileID: 11400000, guid: 75a0ae04c08cebe4eb0c73a0f2f6d7e1, type: 2}
+  - {fileID: 11400000, guid: e0069ab9672644a4da32cd4d979e947e, type: 2}

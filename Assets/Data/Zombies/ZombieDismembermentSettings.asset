@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b822a55dbfd6824a83e5da62ba61d96, type: 3}
+  m_Name: ZombieDismembermentSettings
+  m_EditorClassIdentifier: 
+  bulletChance: 0.5
+  bulletMaxParts: 2
+  shotgunChance: 1
+  shotgunMaxParts: 2
+  heavyChance: 0.95
+  heavyMaxParts: 3
+  explosionChance: 1
+  explosionMaxParts: 3
+  meleeChance: 0
+  meleeMaxParts: 1
+  extraPartChance: 0.45
+  headshotRadius: 0.34
+  headshotWeight: 6
+  debrisSpeedMin: 3.2
+  debrisSpeedMax: 6
+  debrisUpSpeed: 2.8
+  debrisSpin: 720
+  spraySeconds: 0.35
+  bleedSeconds: 3
+  dripSeconds: 5.5
+  sprayRateStart: 420
+  sprayRateEnd: 70
+  dripRate: 16
+  spraySpeedMin: 2.2
+  spraySpeedMax: 4.6
+  spraySizeMin: 0.06
+  spraySizeMax: 0.17
+  poolDelay: 0.35
+  poolRadius: 0.8
+  poolGrowSeconds: 3
+  poolStreakCount: 3

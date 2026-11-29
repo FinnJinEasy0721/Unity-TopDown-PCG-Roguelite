@@ -1,0 +1,218 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!1 &7092526490440033966
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 7
+  m_Component:
+  - component: {fileID: 3361320562099179028}
+  - component: {fileID: 1151574586326658363}
+  m_Layer: 0
+  m_HasEditorInfo: 1
+  m_Name: TimeWeatherController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3361320562099179028
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7092526490440033966}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.2468765, y: 2.4930003, z: -1.3230774}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1151574586326658363
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7092526490440033966}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2329cf94a479ace45bfaf4b3a4ed28de, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  timeOfDay: 2
+  weather: 0
+  sun: {fileID: 0}
+  skyMaterial: {fileID: 2100000, guid: 55dcc6f2867acd343872bbe43a93a71a, type: 2}
+  lamps:
+  - {fileID: 0}
+  driveStreetLamps: 1
+  transitionSeconds: 1.2
+  previewInEditMode: 1
+  timePresets:
+  - time: 0
+    sunElevation: 14
+    sunAzimuth: 78
+    sunColor: {r: 1, g: 0.74, b: 0.48, a: 1}
+    sunIntensity: 0.6
+    shadowStrength: 0.8
+    ambientSky: {r: 0.34, g: 0.3, b: 0.34, a: 1}
+    ambientEquator: {r: 0.23, g: 0.2, b: 0.21, a: 1}
+    ambientGround: {r: 0.09, g: 0.08, b: 0.07, a: 1}
+    ambientIntensity: 0.7
+    fogColor: {r: 0.62, g: 0.55, b: 0.52, a: 1}
+    fogDensity: 0.018
+    skyTint: {r: 0.62, g: 0.52, b: 0.55, a: 1}
+    groundColor: {r: 0.3, g: 0.26, b: 0.24, a: 1}
+    atmosphereThickness: 1.55
+    exposure: 1.2
+    sunSize: 0.07
+    lampsOn: 1
+  - time: 1
+    sunElevation: 40
+    sunAzimuth: 60
+    sunColor: {r: 1, g: 0.93, b: 0.8, a: 1}
+    sunIntensity: 1.05
+    shadowStrength: 0.9
+    ambientSky: {r: 0.42, g: 0.47, b: 0.55, a: 1}
+    ambientEquator: {r: 0.28, g: 0.31, b: 0.34, a: 1}
+    ambientGround: {r: 0.11, g: 0.1, b: 0.08, a: 1}
+    ambientIntensity: 0.95
+    fogColor: {r: 0.68, g: 0.72, b: 0.78, a: 1}
+    fogDensity: 0.008
+    skyTint: {r: 0.52, g: 0.56, b: 0.62, a: 1}
+    groundColor: {r: 0.36, g: 0.34, b: 0.32, a: 1}
+    atmosphereThickness: 1.05
+    exposure: 1.3
+    sunSize: 0.04
+    lampsOn: 0
+  - time: 2
+    sunElevation: 78
+    sunAzimuth: 20
+    sunColor: {r: 1, g: 0.97, b: 0.93, a: 1}
+    sunIntensity: 1.35
+    shadowStrength: 1
+    ambientSky: {r: 0.48, g: 0.54, b: 0.64, a: 1}
+    ambientEquator: {r: 0.3, g: 0.34, b: 0.38, a: 1}
+    ambientGround: {r: 0.12, g: 0.11, b: 0.09, a: 1}
+    ambientIntensity: 1.05
+    fogColor: {r: 0.7, g: 0.75, b: 0.82, a: 1}
+    fogDensity: 0.005
+    skyTint: {r: 0.5, g: 0.54, b: 0.6, a: 1}
+    groundColor: {r: 0.38, g: 0.36, b: 0.34, a: 1}
+    atmosphereThickness: 0.95
+    exposure: 1.35
+    sunSize: 0.035
+    lampsOn: 0
+  - time: 3
+    sunElevation: 45
+    sunAzimuth: 330
+    sunColor: {r: 1, g: 0.9, b: 0.74, a: 1}
+    sunIntensity: 1.15
+    shadowStrength: 0.9
+    ambientSky: {r: 0.45, g: 0.48, b: 0.56, a: 1}
+    ambientEquator: {r: 0.29, g: 0.3, b: 0.33, a: 1}
+    ambientGround: {r: 0.11, g: 0.1, b: 0.08, a: 1}
+    ambientIntensity: 0.95
+    fogColor: {r: 0.7, g: 0.69, b: 0.68, a: 1}
+    fogDensity: 0.008
+    skyTint: {r: 0.53, g: 0.55, b: 0.58, a: 1}
+    groundColor: {r: 0.36, g: 0.33, b: 0.3, a: 1}
+    atmosphereThickness: 1.1
+    exposure: 1.3
+    sunSize: 0.045
+    lampsOn: 0
+  - time: 4
+    sunElevation: 8
+    sunAzimuth: 288
+    sunColor: {r: 1, g: 0.5, b: 0.26, a: 1}
+    sunIntensity: 0.5
+    shadowStrength: 0.8
+    ambientSky: {r: 0.34, g: 0.26, b: 0.28, a: 1}
+    ambientEquator: {r: 0.22, g: 0.17, b: 0.17, a: 1}
+    ambientGround: {r: 0.08, g: 0.06, b: 0.05, a: 1}
+    ambientIntensity: 0.6
+    fogColor: {r: 0.66, g: 0.42, b: 0.34, a: 1}
+    fogDensity: 0.022
+    skyTint: {r: 0.72, g: 0.42, b: 0.32, a: 1}
+    groundColor: {r: 0.26, g: 0.2, b: 0.17, a: 1}
+    atmosphereThickness: 1.75
+    exposure: 1.15
+    sunSize: 0.08
+    lampsOn: 1
+  - time: 5
+    sunElevation: 52
+    sunAzimuth: 250
+    sunColor: {r: 0.55, g: 0.65, b: 0.9, a: 1}
+    sunIntensity: 0.18
+    shadowStrength: 0.55
+    ambientSky: {r: 0.09, g: 0.12, b: 0.2, a: 1}
+    ambientEquator: {r: 0.05, g: 0.07, b: 0.11, a: 1}
+    ambientGround: {r: 0.02, g: 0.03, b: 0.04, a: 1}
+    ambientIntensity: 0.34
+    fogColor: {r: 0.08, g: 0.1, b: 0.16, a: 1}
+    fogDensity: 0.016
+    skyTint: {r: 0.1, g: 0.13, b: 0.22, a: 1}
+    groundColor: {r: 0.05, g: 0.06, b: 0.08, a: 1}
+    atmosphereThickness: 0.75
+    exposure: 0.75
+    sunSize: 0.03
+    lampsOn: 1
+  weatherPresets:
+  - weather: 0
+    sunIntensityMultiplier: 1
+    desaturation: 0
+    sunTint: {r: 1, g: 1, b: 1, a: 1}
+    ambientMultiplier: 1
+    skyTint: {r: 1, g: 1, b: 1, a: 1}
+    skyTintBlend: 0
+    atmosphereMultiplier: 1
+    exposureMultiplier: 1
+    fogDensityAdd: 0
+    fogTint: {r: 1, g: 1, b: 1, a: 1}
+    fogTintBlend: 0
+    rainIntensity: 0
+  - weather: 1
+    sunIntensityMultiplier: 0.5
+    desaturation: 0.35
+    sunTint: {r: 0.92, g: 0.94, b: 0.97, a: 1}
+    ambientMultiplier: 0.88
+    skyTint: {r: 0.62, g: 0.64, b: 0.66, a: 1}
+    skyTintBlend: 0.55
+    atmosphereMultiplier: 1.45
+    exposureMultiplier: 0.9
+    fogDensityAdd: 0.006
+    fogTint: {r: 0.62, g: 0.64, b: 0.66, a: 1}
+    fogTintBlend: 0.5
+    rainIntensity: 0
+  - weather: 2
+    sunIntensityMultiplier: 0.36
+    desaturation: 0.5
+    sunTint: {r: 0.85, g: 0.88, b: 0.95, a: 1}
+    ambientMultiplier: 0.75
+    skyTint: {r: 0.5, g: 0.52, b: 0.55, a: 1}
+    skyTintBlend: 0.7
+    atmosphereMultiplier: 1.7
+    exposureMultiplier: 0.82
+    fogDensityAdd: 0.014
+    fogTint: {r: 0.54, g: 0.56, b: 0.6, a: 1}
+    fogTintBlend: 0.65
+    rainIntensity: 0.35
+  - weather: 3
+    sunIntensityMultiplier: 0.22
+    desaturation: 0.62
+    sunTint: {r: 0.78, g: 0.82, b: 0.9, a: 1}
+    ambientMultiplier: 0.6
+    skyTint: {r: 0.4, g: 0.42, b: 0.46, a: 1}
+    skyTintBlend: 0.8
+    atmosphereMultiplier: 1.9
+    exposureMultiplier: 0.72
+    fogDensityAdd: 0.03
+    fogTint: {r: 0.45, g: 0.47, b: 0.52, a: 1}
+    fogTintBlend: 0.75
+    rainIntensity: 1

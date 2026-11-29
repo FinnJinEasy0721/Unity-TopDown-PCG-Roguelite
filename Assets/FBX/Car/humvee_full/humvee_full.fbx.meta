@@ -1,0 +1,1533 @@
+fileFormatVersion: 2
+guid: WnlO53isVnN6JSbzQBoh8lHj29xMMyUc8tG4OT+SBkWOgyU/Hlw4Beg=
+ModelImporter:
+  serializedVersion: 22361
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    aCLCompressionLevel: 3
+    aCLCurvePrecision: 0.01
+    aCLFastSampleMode: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+    tuanjieGIEnable: 0
+    tuanjieGIGenSDFFactor: 1
+    tuanjieGIGenSDFBias: 0.25
+    tuanjieGIDoubleSidedMode: 0
+    tuanjieGIGenFacetNums: 12
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    totalVerticesCount: 37304
+    totalTrianglesCount: 19196
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  virtualGeometry:
+    virtualGeometry: 0
+    useTransparent: 0
+    setVGForeachMesh: 0
+    isFirstUse: 1
+    virtualGeometrySettings:
+      generateGeometryBuffer: 0
+      surfaceCompensation: 0
+      allMeshUse: 1
+      ignoreSimpleMesh: 0
+      transformScaleState: 0
+      isPossibleOverflow: 0
+      hasBoneData: 0
+      isBoneCountOverflow: 0
+    virtualGeometryPlatformSettings: []
+    selectedVGMeshes:
+    - index: 0
+      meshName: Hull
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 1
+      meshName: Chassis
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 2
+      meshName: Flare_15_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 3
+      meshName: Liner_15_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 4
+      meshName: Flare_15_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 5
+      meshName: Liner_15_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 6
+      meshName: Flare_-17_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 7
+      meshName: Liner_-17_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 8
+      meshName: Flare_-17_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 9
+      meshName: Liner_-17_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 10
+      meshName: Door_Front_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 11
+      meshName: DoorFrameH_Front_-1_0.62
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 12
+      meshName: DoorFrameH_Front_-1_1.28
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 13
+      meshName: DoorFrameV_Front_-1_0.62
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 14
+      meshName: DoorFrameV_Front_-1_1.34
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 15
+      meshName: DoorX_Front_-1_0.65
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 16
+      meshName: DoorX_Front_-1_0.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 17
+      meshName: Handle_Front_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 18
+      meshName: Door_Rear_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 19
+      meshName: DoorFrameH_Rear_-1_0.62
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 20
+      meshName: DoorFrameH_Rear_-1_1.28
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 21
+      meshName: DoorFrameV_Rear_-1_-0.28
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 22
+      meshName: DoorFrameV_Rear_-1_0.54
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 23
+      meshName: DoorX_Rear_-1_-0.25
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 24
+      meshName: DoorX_Rear_-1_-0.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 25
+      meshName: Handle_Rear_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 26
+      meshName: Door_Front_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 27
+      meshName: DoorFrameH_Front_1_0.62
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 28
+      meshName: DoorFrameH_Front_1_1.28
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 29
+      meshName: DoorFrameV_Front_1_0.62
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 30
+      meshName: DoorFrameV_Front_1_1.34
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 31
+      meshName: DoorX_Front_1_0.65
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 32
+      meshName: DoorX_Front_1_0.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 33
+      meshName: Handle_Front_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 34
+      meshName: Door_Rear_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 35
+      meshName: DoorFrameH_Rear_1_0.62
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 36
+      meshName: DoorFrameH_Rear_1_1.28
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 37
+      meshName: DoorFrameV_Rear_1_-0.28
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 38
+      meshName: DoorFrameV_Rear_1_0.54
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 39
+      meshName: DoorX_Rear_1_-0.25
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 40
+      meshName: DoorX_Rear_1_-0.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 41
+      meshName: Handle_Rear_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 42
+      meshName: QuarterSeam_-1_-0.62
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 43
+      meshName: QuarterSeam_-1_-1.52
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 44
+      meshName: RubStrip_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 45
+      meshName: FillerCap_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 46
+      meshName: SideMarker_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 47
+      meshName: QuarterSeam_1_-0.62
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 48
+      meshName: QuarterSeam_1_-1.52
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 49
+      meshName: RubStrip_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 50
+      meshName: FillerCap_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 51
+      meshName: SideMarker_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 52
+      meshName: Glass_-1_0.66
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 53
+      meshName: Glass_-1_-0.24
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 54
+      meshName: Pillar_B_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 55
+      meshName: Pillar_A_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 56
+      meshName: Pillar_C_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 57
+      meshName: Beltline_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 58
+      meshName: Glass_1_0.66
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 59
+      meshName: Glass_1_-0.24
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 60
+      meshName: Pillar_B_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 61
+      meshName: Pillar_A_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 62
+      meshName: Pillar_C_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 63
+      meshName: Beltline_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 64
+      meshName: Windshield_0
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 65
+      meshName: Windshield_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 66
+      meshName: Windshield_Bar
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 67
+      meshName: WS_Pillar_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 68
+      meshName: WS_Pillar_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 69
+      meshName: WS_Top
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 70
+      meshName: WS_Sill
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 71
+      meshName: RearGlass
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 72
+      meshName: Grille
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 73
+      meshName: GrilleSlat_0
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 74
+      meshName: GrilleSlat_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 75
+      meshName: GrilleSlat_2
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 76
+      meshName: GrilleSlat_3
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 77
+      meshName: GrilleSlat_4
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 78
+      meshName: GrilleSlat_5
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 79
+      meshName: GrilleSlat_6
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 80
+      meshName: Headlight_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 81
+      meshName: Headlight_Ring_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 82
+      meshName: Indicator_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 83
+      meshName: Headlight_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 84
+      meshName: Headlight_Ring_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 85
+      meshName: Indicator_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 86
+      meshName: Bumper
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 87
+      meshName: BumperEnd_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 88
+      meshName: BumperEnd_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 89
+      meshName: GuardV_-0.52
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 90
+      meshName: GuardV_-0.26
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 91
+      meshName: GuardV_0.00
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 92
+      meshName: GuardV_0.26
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 93
+      meshName: GuardV_0.52
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 94
+      meshName: GuardH_0.82
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 95
+      meshName: GuardH_1.16
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 96
+      meshName: HoodCrease
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 97
+      meshName: Vent_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 98
+      meshName: Vent_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 99
+      meshName: Tailgate
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 100
+      meshName: TailgateTrim
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 101
+      meshName: Taillight_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 102
+      meshName: TaillightDark_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 103
+      meshName: Taillight_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 104
+      meshName: TaillightDark_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 105
+      meshName: RearBumper
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 106
+      meshName: SpareTyre
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 107
+      meshName: SpareRim
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 108
+      meshName: SpareBracket
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 109
+      meshName: Antenna_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 110
+      meshName: AntennaBase_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 111
+      meshName: Antenna_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 112
+      meshName: AntennaBase_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 113
+      meshName: MirrorArm_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 114
+      meshName: Mirror_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 115
+      meshName: MirrorGlass_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 116
+      meshName: MirrorArm_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 117
+      meshName: Mirror_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 118
+      meshName: MirrorGlass_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 119
+      meshName: Turret_Ring
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 120
+      meshName: Turret_Ring_Lip
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 121
+      meshName: RoofHatch
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 122
+      meshName: Axle_15
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 123
+      meshName: Diff_15
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 124
+      meshName: Axle_-17
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 125
+      meshName: Diff_-17
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 126
+      meshName: Tyre_15_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 127
+      meshName: Rim_15_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 128
+      meshName: Hub_15_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 129
+      meshName: Tyre_15_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 130
+      meshName: Rim_15_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 131
+      meshName: Hub_15_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 132
+      meshName: Tyre_-17_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 133
+      meshName: Rim_-17_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 134
+      meshName: Hub_-17_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 135
+      meshName: Tyre_-17_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 136
+      meshName: Rim_-17_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 137
+      meshName: Hub_-17_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 138
+      meshName: Step_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 139
+      meshName: Step_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 140
+      meshName: Turret_Top
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 141
+      meshName: Turret_Rear
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 142
+      meshName: Turret_Nose
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 143
+      meshName: Turret_Body
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 144
+      meshName: Trigger_Guard
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 145
+      meshName: Top_Hatch
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 146
+      meshName: Spade_Grip_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 147
+      meshName: Spade_Grip_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 148
+      meshName: Side_Armour_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 149
+      meshName: Side_Armour_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 150
+      meshName: Pintle
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 151
+      meshName: Mount_Ring
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 152
+      meshName: Mount_Race
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 153
+      meshName: Mount_Collar
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 154
+      meshName: Hatch_Hinge_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 155
+      meshName: Hatch_Hinge_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 156
+      meshName: Gun_Sight
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 157
+      meshName: Gun_Receiver
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 158
+      meshName: Gun_Muzzle
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 159
+      meshName: Gun_Handle
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 160
+      meshName: Gun_Cover
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 161
+      meshName: Gun_Charging
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 162
+      meshName: Gun_Breach
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 163
+      meshName: Gun_BarrelStep
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 164
+      meshName: Gun_Barrel
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 165
+      meshName: Feed_Chute
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 166
+      meshName: Cradle_Cheek_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 167
+      meshName: Cradle_Cheek_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 168
+      meshName: Cradle_Base
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 169
+      meshName: Bolt_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 170
+      meshName: Bolt_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 171
+      meshName: Ammo_Lid
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 172
+      meshName: Ammo_Can
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 173
+      meshName: Ammo_Bracket
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    supportVGMeshes:
+    - index: 0
+      meshName: Hull
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 1
+      meshName: Chassis
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 2
+      meshName: Flare_15_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 3
+      meshName: Liner_15_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 4
+      meshName: Flare_15_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 5
+      meshName: Liner_15_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 6
+      meshName: Flare_-17_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 7
+      meshName: Liner_-17_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 8
+      meshName: Flare_-17_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 9
+      meshName: Liner_-17_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 10
+      meshName: Door_Front_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 11
+      meshName: DoorFrameH_Front_-1_0.62
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 12
+      meshName: DoorFrameH_Front_-1_1.28
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 13
+      meshName: DoorFrameV_Front_-1_0.62
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 14
+      meshName: DoorFrameV_Front_-1_1.34
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 15
+      meshName: DoorX_Front_-1_0.65
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 16
+      meshName: DoorX_Front_-1_0.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 17
+      meshName: Handle_Front_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 18
+      meshName: Door_Rear_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 19
+      meshName: DoorFrameH_Rear_-1_0.62
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 20
+      meshName: DoorFrameH_Rear_-1_1.28
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 21
+      meshName: DoorFrameV_Rear_-1_-0.28
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 22
+      meshName: DoorFrameV_Rear_-1_0.54
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 23
+      meshName: DoorX_Rear_-1_-0.25
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 24
+      meshName: DoorX_Rear_-1_-0.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 25
+      meshName: Handle_Rear_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 26
+      meshName: Door_Front_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 27
+      meshName: DoorFrameH_Front_1_0.62
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 28
+      meshName: DoorFrameH_Front_1_1.28
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 29
+      meshName: DoorFrameV_Front_1_0.62
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 30
+      meshName: DoorFrameV_Front_1_1.34
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 31
+      meshName: DoorX_Front_1_0.65
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 32
+      meshName: DoorX_Front_1_0.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 33
+      meshName: Handle_Front_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 34
+      meshName: Door_Rear_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 35
+      meshName: DoorFrameH_Rear_1_0.62
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 36
+      meshName: DoorFrameH_Rear_1_1.28
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 37
+      meshName: DoorFrameV_Rear_1_-0.28
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 38
+      meshName: DoorFrameV_Rear_1_0.54
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 39
+      meshName: DoorX_Rear_1_-0.25
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 40
+      meshName: DoorX_Rear_1_-0.001
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 41
+      meshName: Handle_Rear_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 42
+      meshName: QuarterSeam_-1_-0.62
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 43
+      meshName: QuarterSeam_-1_-1.52
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 44
+      meshName: RubStrip_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 45
+      meshName: FillerCap_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 46
+      meshName: SideMarker_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 47
+      meshName: QuarterSeam_1_-0.62
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 48
+      meshName: QuarterSeam_1_-1.52
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 49
+      meshName: RubStrip_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 50
+      meshName: FillerCap_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 51
+      meshName: SideMarker_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 52
+      meshName: Glass_-1_0.66
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 53
+      meshName: Glass_-1_-0.24
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 54
+      meshName: Pillar_B_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 55
+      meshName: Pillar_A_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 56
+      meshName: Pillar_C_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 57
+      meshName: Beltline_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 58
+      meshName: Glass_1_0.66
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 59
+      meshName: Glass_1_-0.24
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 60
+      meshName: Pillar_B_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 61
+      meshName: Pillar_A_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 62
+      meshName: Pillar_C_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 63
+      meshName: Beltline_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 64
+      meshName: Windshield_0
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 65
+      meshName: Windshield_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 66
+      meshName: Windshield_Bar
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 67
+      meshName: WS_Pillar_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 68
+      meshName: WS_Pillar_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 69
+      meshName: WS_Top
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 70
+      meshName: WS_Sill
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 71
+      meshName: RearGlass
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 72
+      meshName: Grille
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 73
+      meshName: GrilleSlat_0
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 74
+      meshName: GrilleSlat_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 75
+      meshName: GrilleSlat_2
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 76
+      meshName: GrilleSlat_3
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 77
+      meshName: GrilleSlat_4
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 78
+      meshName: GrilleSlat_5
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 79
+      meshName: GrilleSlat_6
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 80
+      meshName: Headlight_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 81
+      meshName: Headlight_Ring_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 82
+      meshName: Indicator_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 83
+      meshName: Headlight_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 84
+      meshName: Headlight_Ring_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 85
+      meshName: Indicator_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 86
+      meshName: Bumper
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 87
+      meshName: BumperEnd_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 88
+      meshName: BumperEnd_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 89
+      meshName: GuardV_-0.52
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 90
+      meshName: GuardV_-0.26
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 91
+      meshName: GuardV_0.00
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 92
+      meshName: GuardV_0.26
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 93
+      meshName: GuardV_0.52
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 94
+      meshName: GuardH_0.82
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 95
+      meshName: GuardH_1.16
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 96
+      meshName: HoodCrease
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 97
+      meshName: Vent_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 98
+      meshName: Vent_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 99
+      meshName: Tailgate
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 100
+      meshName: TailgateTrim
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 101
+      meshName: Taillight_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 102
+      meshName: TaillightDark_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 103
+      meshName: Taillight_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 104
+      meshName: TaillightDark_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 105
+      meshName: RearBumper
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 106
+      meshName: SpareTyre
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 107
+      meshName: SpareRim
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 108
+      meshName: SpareBracket
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 109
+      meshName: Antenna_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 110
+      meshName: AntennaBase_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 111
+      meshName: Antenna_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 112
+      meshName: AntennaBase_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 113
+      meshName: MirrorArm_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 114
+      meshName: Mirror_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 115
+      meshName: MirrorGlass_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 116
+      meshName: MirrorArm_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 117
+      meshName: Mirror_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 118
+      meshName: MirrorGlass_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 119
+      meshName: Turret_Ring
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 120
+      meshName: Turret_Ring_Lip
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 121
+      meshName: RoofHatch
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 122
+      meshName: Axle_15
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 123
+      meshName: Diff_15
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 124
+      meshName: Axle_-17
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 125
+      meshName: Diff_-17
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 126
+      meshName: Tyre_15_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 127
+      meshName: Rim_15_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 128
+      meshName: Hub_15_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 129
+      meshName: Tyre_15_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 130
+      meshName: Rim_15_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 131
+      meshName: Hub_15_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 132
+      meshName: Tyre_-17_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 133
+      meshName: Rim_-17_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 134
+      meshName: Hub_-17_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 135
+      meshName: Tyre_-17_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 136
+      meshName: Rim_-17_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 137
+      meshName: Hub_-17_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 138
+      meshName: Step_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 139
+      meshName: Step_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 140
+      meshName: Turret_Top
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 141
+      meshName: Turret_Rear
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 142
+      meshName: Turret_Nose
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 143
+      meshName: Turret_Body
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 144
+      meshName: Trigger_Guard
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 145
+      meshName: Top_Hatch
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 146
+      meshName: Spade_Grip_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 147
+      meshName: Spade_Grip_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 148
+      meshName: Side_Armour_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 149
+      meshName: Side_Armour_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 150
+      meshName: Pintle
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 151
+      meshName: Mount_Ring
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 152
+      meshName: Mount_Race
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 153
+      meshName: Mount_Collar
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 154
+      meshName: Hatch_Hinge_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 155
+      meshName: Hatch_Hinge_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 156
+      meshName: Gun_Sight
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 157
+      meshName: Gun_Receiver
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 158
+      meshName: Gun_Muzzle
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 159
+      meshName: Gun_Handle
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 160
+      meshName: Gun_Cover
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 161
+      meshName: Gun_Charging
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 162
+      meshName: Gun_Breach
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 163
+      meshName: Gun_BarrelStep
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 164
+      meshName: Gun_Barrel
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 165
+      meshName: Feed_Chute
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 166
+      meshName: Cradle_Cheek_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 167
+      meshName: Cradle_Cheek_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 168
+      meshName: Cradle_Base
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 169
+      meshName: Bolt_1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 170
+      meshName: Bolt_-1
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 171
+      meshName: Ammo_Lid
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 172
+      meshName: Ammo_Can
+      lodLevel: 0
+      meshGeometryBuffer: 0
+    - index: 173
+      meshName: Ammo_Bracket
+      lodLevel: 0
+      meshGeometryBuffer: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  overrideDefaultPose: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    namedPoseList:
+    - name: Default
+      skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    defaultPoseIndex: -1
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,24 @@
+AbstractSculpture —— Unity 导入速查
+=====================================
+
+文件
+  AbstractSculpture.fbx            11 个分件、Y-up、1 单位 = 1 米、全平面着色
+  AbstractSculpture.glb            自包含版（贴图内嵌），备选用
+  AbstractSculpture_*_Albedo.png   3 张贴图，和 FBX 放同一目录
+
+尺寸  2.04 × 2.04 × 3.88 m    面数  4364 三角面 / 2202 顶点
+
+导入
+  1. 整个 fbx 文件夹拖进 Assets/
+  2. 选中模型 -> Model 页签：Scale Factor = 1，Normals = Import
+  3. Materials 页签 -> Extract Materials，得到 3 个材质
+     把贴图拖到 Albedo（Color Space 保持 sRGB）：
+       M_Sculpture_BluePaint    -> AbstractSculpture_Blue_Albedo    Metallic 0.22 / Smoothness 0.55
+       M_Sculpture_SteelMottled -> AbstractSculpture_Gray_Albedo    Metallic 0.22 / Smoothness 0.48
+       M_Sculpture_PolishedRing -> AbstractSculpture_Ring_Albedo    Metallic 0.62 / Smoothness 0.62
+  4. 碰撞建议用 BoxCollider 或 6 边形 MeshCollider 包住板脚，别用全模型 MeshCollider
+
+注意
+  - 中心镂空是设计本身，不要加中心柱支撑
+  - 板脚比地面低 5 mm，落地摆放不会悬空
+  - 要压 Draw Call 就把 11 个 Mesh 按材质合并成 3 个

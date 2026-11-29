@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a6451e081a1d6340b38fe5ef93ba778, type: 3}
+  m_Name: Bennelli_M4
+  m_EditorClassIdentifier: 
+  displayName: Bennelli_M4
+  category: 0
+  prefab: {fileID: 1236257789494122, guid: 8b0b86b42def11849a8eba21f4a6a684, type: 3}
+  holdPose: {fileID: 11400000, guid: 859ce5408faec414cac63574a9c64f58, type: 2}
+  aimPose: {fileID: 11400000, guid: 7757d7204178d30429a4afc84fbfb00c, type: 2}
+  aimSpeedMultiplier: 0.7
+  modelScale: 1.5
+  modelGirthScale: 1.4
+  gripPointInModelSpace: {x: 0, y: -0.05, z: 0.14}
+  modelOrientationEuler: {x: 0, y: 180, z: 0}
+  leftHandGripInModelSpace: {x: 0, y: -0.03, z: -0.1}
+  combat:
+    fireMode: 1
+    audioKind: 3
+    damage: 12
+    roundsPerMinute: 120
+    pellets: 8
+    range: 25
+    magazineSize: 8
+    reloadSeconds: 2.4
+    autoReloadWhenEmpty: 1
+    reserveAmmo: 32
+    projectileSpeed: 0
+    projectileLifetime: 6
+    explosionRadius: 0
+    explosionEdgeDamageFraction: 0.35
+    baseSpreadDegrees: 4
+    movingSpreadMultiplier: 1.3
+    aimingSpreadMultiplier: 0.7
+    spreadPerShotDegrees: 0
+    maxSpreadDegrees: 5
+    spreadRecoveryDegreesPerSecond: 8
+    spreadRecoveryDelaySeconds: 0.25
+    scope:
+      enabled: 0
+      viewHalfHeight: 9
+      lookAheadDistance: 3.6
+      focusSeconds: 0.22
+      vignetteRadius: 0.25
+      vignetteSoftness: 0.06
+      vignetteOpacity: 0.92
+      vignetteColor: {r: 0, g: 0, b: 0, a: 1}
+      ringWidth: 0.008
+      ringColor: {r: 0.86, g: 0.92, b: 1, a: 0.8}
+      maxPiercedTargets: 1
+      damageMultiplier: 1
+      damageFalloffPerPierce: 0.1
+    visualKickDegrees: 3.2
+    cameraShakeStrength: 0.1

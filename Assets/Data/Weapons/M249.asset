@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a6451e081a1d6340b38fe5ef93ba778, type: 3}
+  m_Name: M249
+  m_EditorClassIdentifier: 
+  displayName: M249
+  category: 2
+  prefab: {fileID: 1261748888023320, guid: 432643b6e5110004083fdff3e33e490b, type: 3}
+  holdPose: {fileID: 11400000, guid: 859ce5408faec414cac63574a9c64f58, type: 2}
+  aimPose: {fileID: 11400000, guid: 7757d7204178d30429a4afc84fbfb00c, type: 2}
+  aimSpeedMultiplier: 0.7
+  modelScale: 1.5
+  modelGirthScale: 1.4
+  gripPointInModelSpace: {x: 0, y: -0.01, z: 0.11}
+  modelOrientationEuler: {x: 0, y: 180, z: 0}
+  leftHandGripInModelSpace: {x: 0, y: 0.03, z: -0.17}
+  combat:
+    fireMode: 2
+    audioKind: 0
+    damage: 32
+    roundsPerMinute: 700
+    pellets: 1
+    range: 70
+    magazineSize: 100
+    reloadSeconds: 4.5
+    autoReloadWhenEmpty: 1
+    reserveAmmo: 200
+    projectileSpeed: 0
+    projectileLifetime: 6
+    explosionRadius: 0
+    explosionEdgeDamageFraction: 0.35
+    baseSpreadDegrees: 1.1
+    movingSpreadMultiplier: 2.4
+    aimingSpreadMultiplier: 0.35
+    spreadPerShotDegrees: 0.18
+    maxSpreadDegrees: 6.5
+    spreadRecoveryDegreesPerSecond: 6
+    spreadRecoveryDelaySeconds: 0.25
+    scope:
+      enabled: 0
+      viewHalfHeight: 9
+      lookAheadDistance: 3.6
+      focusSeconds: 0.22
+      vignetteRadius: 0.25
+      vignetteSoftness: 0.06
+      vignetteOpacity: 0.92
+      vignetteColor: {r: 0, g: 0, b: 0, a: 1}
+      ringWidth: 0.008
+      ringColor: {r: 0.86, g: 0.92, b: 1, a: 0.8}
+      maxPiercedTargets: 1
+      damageMultiplier: 1
+      damageFalloffPerPierce: 0.1
+    visualKickDegrees: 1.6
+    cameraShakeStrength: 0.05

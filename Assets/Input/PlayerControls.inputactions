@@ -1,0 +1,59 @@
+{
+    "name": "PlayerControls",
+    "maps": [
+        {
+            "name": "Player",
+            "id": "9eeb417b3d1c462ba48704817a52e898",
+            "actions": [
+                { "name": "Move", "type": "Value", "id": "4ec6bf93a1bd4f5eb0be4ffdc3f97c55", "expectedControlType": "Vector2", "processors": "", "interactions": "", "initialStateCheck": true },
+                { "name": "Sprint", "type": "Button", "id": "43fa16d1e10d43c78a03ccae63ced86b", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "Aim", "type": "Button", "id": "0fb5236ebc604f089d59dac129f3d85b", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "Pointer", "type": "Value", "id": "763e13dd823a429fb0d4a333148fb626", "expectedControlType": "Vector2", "processors": "", "interactions": "", "initialStateCheck": true },
+                { "name": "Fire", "type": "Button", "id": "a1b2c3d4e5f60718293a4b5c6d7e8f90", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "Reload", "type": "Button", "id": "c3d4e5f60718293a4b5c6d7e8f901234", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "Interact", "type": "Button", "id": "5b1e7c9d2a4f4e8b9c0d1e2f3a4b5c6d", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "CameraRotate", "type": "Value", "id": "8d3c1f0a6b2e47d5a9c84f17e5b30d62", "expectedControlType": "Axis", "processors": "", "interactions": "", "initialStateCheck": true },
+                { "name": "RadialMenu", "type": "Button", "id": "e6f1a2b3c4d54e6f8a9b0c1d2e3f4a5b", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "Slot1", "type": "Button", "id": "0f651c8a594c4ee2b43b9ad4280cb1ae", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "Slot2", "type": "Button", "id": "773ab401b7d046c6b90f6fc23055f7bb", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "Slot3", "type": "Button", "id": "debef6fd90b340868062ddf9f431d89b", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "Slot4", "type": "Button", "id": "bb13ae528c94436aaa6f09e75f0baaa3", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+                { "name": "Slot5", "type": "Button", "id": "3aabb7b4e1c3443381be78fa311a3fa4", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false }
+            ],
+            "bindings": [
+                { "name": "WASD", "id": "2fad35df50f24b6c943c36b710fa46d1", "path": "2DVector", "interactions": "", "processors": "", "groups": "", "action": "Move", "isComposite": true, "isPartOfComposite": false },
+                { "name": "up", "id": "a2468087bc434066a6e5aff23f529b74", "path": "<Keyboard>/w", "interactions": "", "processors": "", "groups": "", "action": "Move", "isComposite": false, "isPartOfComposite": true },
+                { "name": "down", "id": "6b97e090374644a2b69790a56eae3f7f", "path": "<Keyboard>/s", "interactions": "", "processors": "", "groups": "", "action": "Move", "isComposite": false, "isPartOfComposite": true },
+                { "name": "left", "id": "03139220e30e4d5591959f764d00788f", "path": "<Keyboard>/a", "interactions": "", "processors": "", "groups": "", "action": "Move", "isComposite": false, "isPartOfComposite": true },
+                { "name": "right", "id": "2aada1f8bc3c4611a043ed7f3b0d12e2", "path": "<Keyboard>/d", "interactions": "", "processors": "", "groups": "", "action": "Move", "isComposite": false, "isPartOfComposite": true },
+                { "name": "Arrows", "id": "3d95dbaf95bf40a89c0cd04bdf35dd6b", "path": "2DVector", "interactions": "", "processors": "", "groups": "", "action": "Move", "isComposite": true, "isPartOfComposite": false },
+                { "name": "up", "id": "e5acce2760f444c5847f64e72b73e92a", "path": "<Keyboard>/upArrow", "interactions": "", "processors": "", "groups": "", "action": "Move", "isComposite": false, "isPartOfComposite": true },
+                { "name": "down", "id": "c375ddcbddab4e8bbd2f35a72be0a50c", "path": "<Keyboard>/downArrow", "interactions": "", "processors": "", "groups": "", "action": "Move", "isComposite": false, "isPartOfComposite": true },
+                { "name": "left", "id": "181a99d1cb4c47df8032f8afd2016013", "path": "<Keyboard>/leftArrow", "interactions": "", "processors": "", "groups": "", "action": "Move", "isComposite": false, "isPartOfComposite": true },
+                { "name": "right", "id": "cf32bf4b75bf432dae2535337e0fe4b0", "path": "<Keyboard>/rightArrow", "interactions": "", "processors": "", "groups": "", "action": "Move", "isComposite": false, "isPartOfComposite": true },
+                { "name": "Left Shift", "id": "6e8742ca65074005ac67371a21b44009", "path": "<Keyboard>/leftShift", "interactions": "", "processors": "", "groups": "", "action": "Sprint", "isComposite": false, "isPartOfComposite": false },
+                { "name": "Right Shift", "id": "e108718835664b18a378ba14f826ce87", "path": "<Keyboard>/rightShift", "interactions": "", "processors": "", "groups": "", "action": "Sprint", "isComposite": false, "isPartOfComposite": false },
+                { "name": "Right Mouse", "id": "ac25b9e1793c4ce1908c143a780707e3", "path": "<Mouse>/rightButton", "interactions": "", "processors": "", "groups": "", "action": "Aim", "isComposite": false, "isPartOfComposite": false },
+                { "name": "Mouse Position", "id": "786e9811f4fa48d7ae8c990c2a3be7aa", "path": "<Mouse>/position", "interactions": "", "processors": "", "groups": "", "action": "Pointer", "isComposite": false, "isPartOfComposite": false },
+                { "name": "Left Mouse", "id": "b2c3d4e5f60718293a4b5c6d7e8f9012", "path": "<Mouse>/leftButton", "interactions": "", "processors": "", "groups": "", "action": "Fire", "isComposite": false, "isPartOfComposite": false },
+                { "name": "R", "id": "d4e5f60718293a4b5c6d7e8f90123456", "path": "<Keyboard>/r", "interactions": "", "processors": "", "groups": "", "action": "Reload", "isComposite": false, "isPartOfComposite": false },
+                { "name": "F", "id": "9f8e7d6c5b4a4938271605f4e3d2c1b0", "path": "<Keyboard>/f", "interactions": "", "processors": "", "groups": "", "action": "Interact", "isComposite": false, "isPartOfComposite": false },
+                { "name": "V", "id": "f7a2b3c4d5e64f7a9b0c1d2e3f4a5b6c", "path": "<Keyboard>/v", "interactions": "", "processors": "", "groups": "", "action": "RadialMenu", "isComposite": false, "isPartOfComposite": false },
+                { "name": "QE", "id": "b7e2f4a3c1d9482f8a6b0d5c3e7f2190", "path": "1DAxis", "interactions": "", "processors": "", "groups": "", "action": "CameraRotate", "isComposite": true, "isPartOfComposite": false },
+                { "name": "negative", "id": "c4a7d1e9b3f24a6e9d8c0b1f2e3a4d5c", "path": "<Keyboard>/q", "interactions": "", "processors": "", "groups": "", "action": "CameraRotate", "isComposite": false, "isPartOfComposite": true },
+                { "name": "positive", "id": "d5b8e2f0c4a31b7f0e9d1c2a3b4c5d6e", "path": "<Keyboard>/e", "interactions": "", "processors": "", "groups": "", "action": "CameraRotate", "isComposite": false, "isPartOfComposite": true },
+                { "name": "Digit 1", "id": "8ef032b9dd414d80a0f0d0f89571d008", "path": "<Keyboard>/1", "interactions": "", "processors": "", "groups": "", "action": "Slot1", "isComposite": false, "isPartOfComposite": false },
+                { "name": "Numpad 1", "id": "128d6150a40b4dafaa7883268260a5e7", "path": "<Keyboard>/numpad1", "interactions": "", "processors": "", "groups": "", "action": "Slot1", "isComposite": false, "isPartOfComposite": false },
+                { "name": "Digit 2", "id": "e31726fb388847efa8930a3aa9cf264d", "path": "<Keyboard>/2", "interactions": "", "processors": "", "groups": "", "action": "Slot2", "isComposite": false, "isPartOfComposite": false },
+                { "name": "Numpad 2", "id": "e6271d77e7ea4f20a973f83f633b754e", "path": "<Keyboard>/numpad2", "interactions": "", "processors": "", "groups": "", "action": "Slot2", "isComposite": false, "isPartOfComposite": false },
+                { "name": "Digit 3", "id": "e2e81a8d5900406d87f76021fe48cd41", "path": "<Keyboard>/3", "interactions": "", "processors": "", "groups": "", "action": "Slot3", "isComposite": false, "isPartOfComposite": false },
+                { "name": "Numpad 3", "id": "ada3285462984f10a6d169ff6447e4cb", "path": "<Keyboard>/numpad3", "interactions": "", "processors": "", "groups": "", "action": "Slot3", "isComposite": false, "isPartOfComposite": false },
+                { "name": "Digit 4", "id": "8924947315c3459fbaac24e96a827f77", "path": "<Keyboard>/4", "interactions": "", "processors": "", "groups": "", "action": "Slot4", "isComposite": false, "isPartOfComposite": false },
+                { "name": "Numpad 4", "id": "f63f9e41bf044eac9a92f05ea83b0c03", "path": "<Keyboard>/numpad4", "interactions": "", "processors": "", "groups": "", "action": "Slot4", "isComposite": false, "isPartOfComposite": false },
+                { "name": "Digit 5", "id": "74e51779a1f644d0834c70115840a1e2", "path": "<Keyboard>/5", "interactions": "", "processors": "", "groups": "", "action": "Slot5", "isComposite": false, "isPartOfComposite": false },
+                { "name": "Numpad 5", "id": "2569b9c6c34d4fdca008fb983201c95d", "path": "<Keyboard>/numpad5", "interactions": "", "processors": "", "groups": "", "action": "Slot5", "isComposite": false, "isPartOfComposite": false }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

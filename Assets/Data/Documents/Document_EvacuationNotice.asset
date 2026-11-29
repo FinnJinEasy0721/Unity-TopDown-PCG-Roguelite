@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 750426d3b643b144ea6742e745733d0e, type: 3}
+  m_Name: Document_EvacuationNotice
+  m_EditorClassIdentifier: 
+  title: "\u64A4\u79BB\u901A\u544A \xB7 \u7B2C 7 \u533A"
+  subtitle: "\u5E02\u653F\u5E94\u6025\u6307\u6325\u90E8 / \u7F16\u53F7 07-B / 20:40
+    \u7B7E\u53D1"
+  body: "\u4E00\u3001\u4ECA\u665A\u4E8C\u5341\u4E00\u65F6\u8D77\uFF0C\u7B2C\u4E03\u533A\u5168\u57DF\u8FDB\u5165\u5C01\u9501\u3002\u6240\u6709\u5C45\u6C11\u6CBF\u4E2D\u592E\u5927\u9053\u5411\u897F\u64A4\u79BB\uFF0C\u7981\u6B62\u7A7F\u8D8A\u68C0\u67E5\u7AD9\u3002\n\n\u4E8C\u3001\u4E0D\u8981\u76F8\u4FE1\u4EFB\u4F55\u81EA\u79F0\u6551\u63F4\u961F\u7684\u8F66\u8F86\u3002\u771F\u6B63\u7684\u63A5\u5E94\u70B9\u53EA\u5728\u65E7\u6E2F\u533A\uFF0C\u6807\u8BB0\u4E3A\u767D\u706F\u3002\n\n\u4E09\u3001\u5982\u679C\u4F60\u8BFB\u5230\u8FD9\u5F20\u7EB8\uFF0C\u8BF4\u660E\u53D1\u7EB8\u7684\u4EBA\u5DF2\u7ECF\u6CA1\u80FD\u8D70\u5230\u90A3\u91CC\u3002\u628A\u7F16\u53F7\u8BB0\u4E0B\u6765\uFF0C\u4EA4\u7ED9\u4E0B\u4E00\u4E2A\u8FD8\u6D3B\u7740\u7684\u4EBA\u3002\n\n\u56DB\u3001\u4E0D\u8981\u56DE\u5934\u3002"
+  signature: "\u2014\u2014 \u503C\u73ED\u8C03\u5EA6\u5458 \xB7 \u624B\u8BB0"
+  paperTexture: {fileID: 2800000, guid: 2c0ea74a07f81bd40b8f319d218a24cd, type: 3}
+  paperTint: {r: 1, g: 1, b: 1, a: 1}
+  font: {fileID: 11400000, guid: 404f8ba69f7514c49897ebee767fd972, type: 2}
+  inkColor: {r: 0.19, g: 0.15, b: 0.1, a: 1}
+  stamp: "\u5DF2\u9605"
